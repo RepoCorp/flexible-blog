@@ -1,0 +1,7 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/flexible-blog-infra.ts",
+  "context": {
+    "@aws-cdk/core:bootstrapQualifier": "flexblog",
+    "aws:region": "us-east-1"
+  }
+}
